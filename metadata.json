@@ -1,0 +1,5 @@
+{
+  "name": "Tradutor Pro: EPUB & TXT",
+  "description": "Uma ferramenta profissional para traduzir livros e documentos inteiros (EPUB e TXT) para o Português Brasileiro, preservando a formatação original usando o poder do Gemini AI.",
+  "requestFramePermissions": []
+}
